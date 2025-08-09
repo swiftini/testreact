@@ -1,0 +1,61 @@
+.main-header {
+  text-align: center;
+  margin-top: 2rem;
+  background: linear-gradient(90deg, #38b2ac 0%, #4299e1 100%);
+  color: #fff;
+  padding: 2rem 0;
+  border-radius: 0 0 1rem 1rem;
+  box-shadow: 0 2px 8px rgba(66,153,225,0.08);
+}
+
+.main-header h1 {
+  margin: 0;
+  font-size: 2.5rem;
+  letter-spacing: 1px;
+}
+
+.main-header p {
+  margin: 0.5rem 0 0 0;
+  font-size: 1.25rem;
+  color: #e6fffa;
+}
+
+.main-footer {
+  text-align: center;
+  margin-top: 3rem;
+  color: #fff;
+  background: linear-gradient(90deg, #4299e1 0%, #38b2ac 100%);
+  padding: 1rem 0;
+  border-radius: 1rem 1rem 0 0;
+  box-shadow: 0 -2px 8px rgba(56,178,172,0.08);
+}
+
+.main-footer small {
+  font-size: 1rem;
+}
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: linear-gradient(135deg, #e6fffa 0%, #bee3f8 100%);
+  min-height: 100vh;
+}
+
+.App {
+  text-align: center;
+  margin-top: 4rem;
+  background: #fff;
+  border-radius: 1rem;
+  box-shadow: 0 4px 24px rgba(66,153,225,0.08);
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 2rem 1rem;
+}
+
+.App h1 {
+  color: #38b2ac;
+}
+
+.App p {
+  color: #4299e1;
+}
